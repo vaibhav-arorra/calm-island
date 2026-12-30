@@ -8,6 +8,12 @@ Works on **any Linux distro running GNOME 45–51** (Ubuntu, Fedora, openSUSE, A
 
 ![Calm Island — Lavender Hero Desktop](assets/screenshots/hero-desktop.png)
 
+## Live Demo
+
+![Calm Island — Lavender Live Demo](assets/demo/calm-island-demo.gif)
+
+*(Full HD demo MP4 also attached to the [v12-lavender release](https://github.com/vaibhav-arorra/calm-island/releases/tag/v12-lavender).)*
+
 ## Showcase
 
 | Native Control Center | Dynamic Island — Now Playing |
