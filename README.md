@@ -6,6 +6,18 @@ A velvet-glass **GNOME Shell 45–51** extension featuring an Apple-style Dynami
 
 Works on **any Linux distro running GNOME 45–51** (Ubuntu, Fedora, openSUSE, Arch, Debian, Manjaro, Zorin).
 
+![Calm Island — Lavender Hero Desktop](assets/screenshots/hero-desktop.png)
+
+## Showcase
+
+| Native Control Center | Dynamic Island — Now Playing |
+| :---: | :---: |
+| ![Control Center](assets/screenshots/control-center.png) | ![Dynamic Island Playing](assets/screenshots/dynamic-island-playing.png) |
+
+| Spotlight Search Everything (`F3`) |
+| :---: |
+| ![Spotlight Search](assets/screenshots/spotlight-search.png) |
+
 ## Features
 - **Dynamic Island:** Real Spotify icon (click to open when idle; `F2` shortcut), always-visible camera privacy dot (orange off / glowing green on), live Cairo waveform when playing, and Spotlight-style search bar (`F3`).
 - **Debounced Auto-Hide Capsule Dock:** Smoothly slides away when windows fill the screen; hover or scroll the bottom edge to bring it up.
