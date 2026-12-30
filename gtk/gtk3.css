@@ -1,0 +1,10 @@
+/* Calm Island v12 — Lavender GTK3 palette */
+@define-color theme_selected_bg_color #7c67b8;
+@define-color theme_selected_fg_color #f5f2fc;
+@define-color theme_bg_color #15121d;
+@define-color theme_fg_color #f5f2fc;
+@define-color theme_base_color #100e17;
+@define-color theme_text_color #f5f2fc;
+@define-color insensitive_bg_color #14111b;
+@define-color insensitive_fg_color #83799c;
+@define-color borders rgba(196, 181, 253, 0.22);

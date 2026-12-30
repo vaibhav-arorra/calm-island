@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.calm-island-public" path="/org/gnome/shell/extensions/calm-island-public/">
+    <key name="open-spotify" type="as">
+      <default>['F2']</default>
+      <summary>Open Spotify</summary>
+      <description>Launch or focus Spotify from anywhere without modifying existing system shortcuts.</description>
+    </key>
+    <key name="toggle-search" type="as">
+      <default>['F3']</default>
+      <summary>Toggle Dynamic Island Search</summary>
+      <description>Open or close the Dynamic Island Spotlight search bar.</description>
+    </key>
+    <key name="toggle-assistant" type="as">
+      <default>['F4']</default>
+      <summary>Toggle Voice Assistant</summary>
+      <description>Open or close the Voice Assistant orb.</description>
+    </key>
+    <key name="custom-app-name" type="s">
+      <default>''</default>
+      <summary>Custom Dev Pill App Name</summary>
+      <description>Optional label for a custom standalone web app button inside the Dev pill.</description>
+    </key>
+    <key name="custom-app-url" type="s">
+      <default>''</default>
+      <summary>Custom Dev Pill App URL</summary>
+      <description>Optional URL opened as an independent standalone window from the Dev pill.</description>
+    </key>
+    <key name="mail-app-url" type="s">
+      <default>''</default>
+      <summary>Web Mail App URL</summary>
+      <description>Optional webmail URL (for example Titan Mail, Proton, or Gmail) opened as a standalone window from the Apps pill.</description>
+    </key>
+    <key name="assistant-enabled" type="b">
+      <default>true</default>
+      <summary>Show Voice Assistant Pill</summary>
+      <description>Display the Voice Assistant orb pill on the right edge of the dock.</description>
+    </key>
+    <key name="feedback-url" type="s">
+      <default>'mailto:vaibhavarora@pxlsstudio.in'</default>
+      <summary>Bug Report &amp; Feedback URL</summary>
+      <description>URL or email opened when submitting a bug report or feature request to PXLS Studio.</description>
+    </key>
+  </schema>
+</schemalist>

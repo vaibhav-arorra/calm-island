@@ -1,0 +1,36 @@
+/* Calm Island v12 — Lavender GTK4 palette */
+@define-color accent_color #c4b5fd;
+@define-color accent_bg_color #7c67b8;
+@define-color accent_fg_color #120f1a;
+
+@define-color window_bg_color #15121d;
+@define-color window_fg_color #f5f2fc;
+
+@define-color view_bg_color #100e17;
+@define-color view_fg_color #f5f2fc;
+
+@define-color headerbar_bg_color #1d1828;
+@define-color headerbar_fg_color #f5f2fc;
+@define-color headerbar_backdrop_color #14111b;
+
+@define-color popover_bg_color #1b1725;
+@define-color popover_fg_color #f5f2fc;
+
+@define-color card_bg_color #211c2d;
+@define-color card_fg_color #f5f2fc;
+@define-color card_shade_color rgba(0, 0, 0, 0.36);
+
+@define-color sidebar_bg_color #14111b;
+@define-color sidebar_fg_color #ddd5f0;
+
+@define-color dialog_bg_color #1b1725;
+@define-color dialog_fg_color #f5f2fc;
+
+@define-color success_color #6ee7b7;
+@define-color warning_color #fde68a;
+@define-color error_color #fca5a5;
+
+popover > contents {
+  border-radius: 18px;
+  border: 1px solid rgba(196, 181, 253, 0.24);
+}

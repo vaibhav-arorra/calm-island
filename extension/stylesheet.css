@@ -1,0 +1,477 @@
+/* Calm Island v12 — Lavender Velvet-Glass Edition
+ * Deep obsidian-plum glass, soft Lavender (#c4b5fd) & Periwinkle (#a5b4fc),
+ * crisp 44x22 Apple battery % + external charging bolt, Siri-style Voice Orb,
+ * debounced zero-glitch dock, smooth neighbor-shifting drag reorder.
+ */
+
+.ci-panel-calm #panel {
+    background-color: rgba(18, 15, 25, 0.90);
+    border-bottom: 1px solid rgba(196, 181, 253, 0.16);
+}
+
+.ci-panel-hidden #panel {
+    border-bottom-width: 0;
+    background-color: transparent;
+}
+
+#panel .panel-button {
+    border-radius: 999px;
+    margin: 2px 3px;
+    padding: 0 10px;
+    color: #f5f2fc;
+    transition-duration: 140ms;
+}
+
+#panel .panel-button:hover,
+#panel .panel-button:checked,
+#panel .panel-button:active {
+    background-color: rgba(196, 181, 253, 0.18);
+    color: #c4b5fd;
+}
+
+.ci-overview-active { padding-top: 38px; }
+
+.ci-top-hover-zone,
+.ci-bottom-hover-zone,
+.ci-dismiss-layer {
+    background-color: transparent;
+}
+
+/* ── Apple-Style Obsidian Dynamic Island + Search Button ────────────── */
+.ci-island-shell { spacing: 0; }
+
+.ci-island {
+    background-color: rgba(10, 8, 14, 0.96);
+    border: 1px solid rgba(196, 181, 253, 0.22);
+    border-radius: 999px;
+    height: 34px;
+    padding: 0 10px;
+    spacing: 6px;
+    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.62);
+    transition-duration: 180ms;
+}
+
+.ci-island:hover {
+    background-color: rgba(18, 14, 26, 0.98);
+    border-color: rgba(196, 181, 253, 0.44);
+}
+
+.ci-island-main-btn { padding: 0 4px; border-radius: 999px; }
+
+.ci-island-search-btn {
+    width: 24px;
+    height: 24px;
+    border-radius: 12px;
+    background-color: rgba(196, 181, 253, 0.12);
+    transition-duration: 140ms;
+}
+
+.ci-island-search-btn:hover { background-color: rgba(196, 181, 253, 0.28); }
+
+.ci-island-playing {
+    border-color: rgba(29, 185, 84, 0.56);
+    box-shadow: 0 8px 28px rgba(29, 185, 84, 0.20), 0 8px 24px rgba(0, 0, 0, 0.58);
+}
+
+.ci-island-cam-live {
+    border-color: rgba(34, 197, 94, 0.72);
+    box-shadow: 0 0 18px rgba(34, 197, 94, 0.30), 0 8px 24px rgba(0, 0, 0, 0.60);
+}
+
+.ci-island-row { spacing: 8px; }
+.ci-island-spotify { padding: 0; }
+.ci-spotify-icon { border-radius: 999px; }
+.ci-island-label { font-size: 12px; font-weight: 600; color: #f5f2fc; }
+.ci-cam-wrap { padding: 0 3px 0 1px; }
+.ci-cam-dot { width: 8px; height: 8px; border-radius: 999px; }
+.ci-cam-off { background-color: #f59e0b; box-shadow: 0 0 7px rgba(245, 158, 11, 0.75); }
+.ci-cam-on { background-color: #22c55e; box-shadow: 0 0 10px rgba(34, 197, 94, 0.94); }
+
+/* ── Razor-Sharp 44×22 Apple Battery Capsule + External Charging Bolt ─ */
+.ci-abat-outer { spacing: 2px; }
+
+.ci-abat-body {
+    width: 44px;
+    height: 22px;
+    padding: 1px;
+    border-radius: 6px;
+    border: 1px solid rgba(255, 255, 255, 0.60);
+    background-color: rgba(255, 255, 255, 0.14);
+}
+
+.ci-abat-fill {
+    height: 18px;
+    border-radius: 4px;
+}
+
+.ci-abat-normal { background-color: #ffffff; }
+.ci-abat-low { background-color: #ff3b30; }
+.ci-abat-charging { background-color: #34c759; }
+
+.ci-abat-label {
+    font-size: 11px;
+    font-weight: 800;
+}
+
+.ci-abat-label-dark { color: #0f0c14; }
+.ci-abat-label-light { color: #ffffff; }
+
+.ci-abat-nub {
+    width: 3px;
+    height: 9px;
+    border-radius: 0 2px 2px 0;
+    background-color: rgba(255, 255, 255, 0.60);
+}
+
+.ci-abat-bolt {
+    font-size: 12px;
+    color: #34c759;
+    padding-left: 2px;
+}
+
+/* ── Uniform 52px Lavender Velvet-Glass Capsules ────────────────────── */
+.ci-dock-container { spacing: 9px; }
+
+.ci-capsule {
+    height: 52px;
+    background-color: rgba(18, 15, 25, 0.90);
+    border: 1px solid rgba(196, 181, 253, 0.18);
+    border-radius: 26px;
+    padding: 0 17px;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.50);
+    color: #f5f2fc;
+    transition-duration: 160ms;
+}
+
+.ci-telemetry-pill:hover,
+.ci-dev-pill:hover {
+    background-color: rgba(30, 25, 42, 0.97);
+    border-color: rgba(196, 181, 253, 0.64);
+    box-shadow: 0 12px 32px rgba(196, 181, 253, 0.18), 0 8px 22px rgba(0, 0, 0, 0.50);
+}
+
+.ci-ram-pill:hover {
+    border-color: rgba(165, 180, 252, 0.68);
+    box-shadow: 0 12px 32px rgba(165, 180, 252, 0.18), 0 8px 22px rgba(0, 0, 0, 0.50);
+}
+
+.ci-status-pill { spacing: 4px; padding: 0 13px; }
+.ci-dev-pill { padding: 0 16px; }
+.ci-apps-pill { spacing: 5px; padding: 0 12px; }
+.ci-apps-row { spacing: 6px; }
+
+/* Standalone Antigravity Siri-Style Voice Assistant Pill */
+.ci-assistant-pill {
+    width: 52px;
+    height: 52px;
+    padding: 0;
+    border-radius: 26px;
+    background-color: rgba(46, 35, 74, 0.92);
+    border: 1px solid rgba(196, 181, 253, 0.56);
+    box-shadow: 0 0 16px rgba(196, 181, 253, 0.24), 0 10px 26px rgba(0, 0, 0, 0.48);
+}
+
+.ci-assistant-pill:hover {
+    background-color: rgba(70, 52, 114, 0.96);
+    border-color: rgba(216, 204, 255, 0.88);
+    box-shadow: 0 0 24px rgba(196, 181, 253, 0.44), 0 10px 26px rgba(0, 0, 0, 0.50);
+}
+
+.ci-assistant-listening {
+    background-color: rgba(124, 92, 214, 0.96);
+    border-color: #ffffff;
+    box-shadow: 0 0 28px rgba(196, 181, 253, 0.72);
+}
+
+.ci-vdivider {
+    width: 1px;
+    height: 20px;
+    margin: 0 5px;
+    background-color: rgba(196, 181, 253, 0.18);
+}
+
+.ci-grid-btn { width: 38px; height: 38px; border-radius: 19px; transition-duration: 140ms; }
+.ci-grid-btn:hover { background-color: rgba(196, 181, 253, 0.16); }
+
+/* Zero translucent hover backdrop on dock app icons! */
+.ci-dock-app-btn {
+    width: 40px;
+    height: 40px;
+    border-radius: 20px;
+    padding: 0;
+    background-color: transparent;
+    transition-duration: 140ms;
+}
+.ci-dock-app-btn:hover { background-color: transparent; }
+
+.ci-titan-badge {
+    border-radius: 9px;
+    background-color: rgba(255, 255, 255, 0.94);
+    padding: 2px;
+}
+.ci-titan-img { border-radius: 6px; }
+
+.ci-seg-btn { height: 36px; border-radius: 18px; padding: 0 9px; transition-duration: 140ms; }
+.ci-bat-btn { padding: 0 6px; }
+.ci-seg-btn:hover { background-color: rgba(196, 181, 253, 0.16); }
+.ci-seg-row { spacing: 9px; }
+.ci-seg-row-tight { spacing: 6px; }
+
+/* ── Icons & Typography ─────────────────────────────────────────────── */
+.ci-icon { color: #f5f2fc; }
+.ci-icon-muted { color: #a79fc0; }
+.ci-icon-accent { color: #c4b5fd; }
+.ci-icon-warm { color: #a5b4fc; }
+.ci-icon-blush { color: #f0c4c8; }
+.ci-icon-ok { color: #6ee7b7; }
+.ci-icon-bad { color: #fca5a5; }
+.ci-icon-orb { color: #ffffff; }
+
+.ci-stat-val { font-size: 13.5px; font-weight: 700; color: #f5f2fc; }
+.ci-stat-unit { font-size: 12.5px; font-weight: 500; color: #a79fc0; }
+.ci-clock-text { font-size: 13.5px; font-weight: 600; color: #f5f2fc; }
+
+.ci-dot { width: 7px; height: 7px; border-radius: 999px; }
+.ci-dot-ok { background-color: #6ee7b7; box-shadow: 0 0 8px rgba(110, 231, 183, 0.72); }
+.ci-dot-idle { background-color: #c4b5fd; }
+.ci-dot-muted { background-color: #fca5a5; }
+
+/* ── Velvet-Glass Popup Cards ───────────────────────────────────────── */
+.ci-popup-card {
+    background-color: rgba(19, 16, 28, 0.96);
+    border: 1px solid rgba(196, 181, 253, 0.24);
+    border-radius: 26px;
+    padding: 19px;
+    min-width: 326px;
+    box-shadow: 0 26px 64px rgba(0, 0, 0, 0.68);
+    color: #f5f2fc;
+}
+
+.ci-island-card {
+    background-color: rgba(10, 8, 14, 0.98);
+    border-color: rgba(196, 181, 253, 0.28);
+    border-radius: 28px;
+}
+
+/* Siri-Style Voice Assistant Orb */
+.ci-assistant-card { min-width: 336px; }
+
+.ci-voice-orb {
+    width: 72px;
+    height: 72px;
+    border-radius: 36px;
+    background-color: rgba(124, 92, 214, 0.42);
+    border: 2px solid rgba(196, 181, 253, 0.72);
+    box-shadow: 0 0 28px rgba(196, 181, 253, 0.36);
+    transition-duration: 180ms;
+}
+
+.ci-voice-orb:hover {
+    background-color: rgba(139, 108, 232, 0.62);
+    border-color: #ffffff;
+    box-shadow: 0 0 36px rgba(196, 181, 253, 0.56);
+}
+
+.ci-voice-orb-live {
+    background-color: rgba(167, 139, 250, 0.85);
+    border-color: #ffffff;
+    box-shadow: 0 0 42px rgba(196, 181, 253, 0.84);
+}
+
+.ci-voice-status {
+    font-size: 12px;
+    color: #cfc6ea;
+    text-align: center;
+}
+
+.ci-search-card { min-width: 400px; }
+
+.ci-search-entry {
+    border-radius: 14px;
+    padding: 10px 14px;
+    background-color: rgba(245, 242, 252, 0.08);
+    border: 1px solid rgba(196, 181, 253, 0.32);
+    color: #f5f2fc;
+    font-size: 14px;
+}
+
+.ci-search-results { spacing: 5px; }
+
+.ci-search-result {
+    border-radius: 12px;
+    padding: 9px 12px;
+    text-align: left;
+    color: #f5f2fc;
+    background-color: rgba(245, 242, 252, 0.05);
+    border: 1px solid transparent;
+    transition-duration: 120ms;
+}
+
+.ci-search-result:hover {
+    background-color: rgba(196, 181, 253, 0.18);
+    border-color: rgba(196, 181, 253, 0.48);
+}
+
+/* ── Draggable Volume & Brightness Sliders ──────────────────────────── */
+.ci-drag-slider { }
+.ci-drag-track { border-radius: 99px; background-color: rgba(245, 242, 252, 0.16); }
+.ci-drag-fill { border-radius: 99px; background-color: #c4b5fd; }
+.ci-drag-fill-vol { background-color: #c4b5fd; }
+.ci-drag-fill-bright { background-color: #f5f2fc; }
+.ci-bright-icon-box { padding: 8px 14px; }
+
+/* ── Live Window Previews ───────────────────────────────────────────── */
+.ci-preview-row { spacing: 10px; }
+.ci-preview-tile { spacing: 6px; }
+.ci-preview-btn {
+    border-radius: 14px;
+    padding: 4px;
+    background-color: rgba(245, 242, 252, 0.06);
+    border: 1px solid rgba(196, 181, 253, 0.18);
+    transition-duration: 130ms;
+}
+.ci-preview-btn:hover {
+    border-color: rgba(196, 181, 253, 0.64);
+    background-color: rgba(196, 181, 253, 0.12);
+}
+.ci-preview-thumb { border-radius: 10px; overflow: hidden; }
+.ci-preview-meta { spacing: 6px; }
+.ci-preview-title { font-size: 11px; font-weight: 600; color: #f5f2fc; }
+
+/* ── Expandable Power Drawer ────────────────────────────────────────── */
+.ci-power-drawer {
+    spacing: 6px;
+    padding: 8px;
+    border-radius: 16px;
+    background-color: rgba(245, 242, 252, 0.06);
+    border: 1px solid rgba(196, 181, 253, 0.18);
+}
+.ci-power-opt { border-radius: 12px; padding: 8px 4px; transition-duration: 130ms; }
+.ci-power-opt:hover { background-color: rgba(196, 181, 253, 0.20); }
+.ci-power-opt-col { spacing: 4px; }
+.ci-power-opt-label { font-size: 10px; font-weight: 600; color: #dcd4f0; }
+
+.ci-card-inner { spacing: 11px; }
+.ci-card-header { spacing: 8px; }
+.ci-card-title { font-size: 15px; font-weight: 700; color: #f5f2fc; }
+.ci-card-subtitle { font-size: 12px; color: #a79fc0; }
+.ci-section-label { font-size: 11px; font-weight: 700; color: #c4b5fd; margin-top: 2px; }
+
+.ci-wifi-card { min-width: 326px; }
+.ci-wifi-list { spacing: 6px; min-height: 44px; }
+
+/* Control Center Tiles */
+.ci-cc-tile {
+    border-radius: 16px;
+    padding: 10px 12px;
+    background-color: rgba(245, 242, 252, 0.08);
+    border: 1px solid rgba(196, 181, 253, 0.16);
+    color: #f5f2fc;
+    font-size: 12px;
+    font-weight: 600;
+    transition-duration: 140ms;
+}
+.ci-cc-tile:hover {
+    background-color: rgba(245, 242, 252, 0.14);
+    border-color: rgba(196, 181, 253, 0.52);
+}
+.ci-cc-active {
+    background-color: rgba(196, 181, 253, 0.26);
+    border-color: rgba(196, 181, 253, 0.72);
+}
+.ci-cc-active-soft {
+    background-color: rgba(165, 180, 252, 0.22);
+    border-color: rgba(165, 180, 252, 0.58);
+}
+.ci-cc-active-blush {
+    background-color: rgba(240, 196, 200, 0.24);
+    border-color: rgba(240, 196, 200, 0.66);
+}
+.ci-cc-inner { spacing: 2px; }
+.ci-cc-label { font-size: 13px; font-weight: 700; color: #f5f2fc; }
+.ci-cc-sub { font-size: 11px; color: #dcd4f0; }
+
+/* Calendar Popup */
+.ci-cal-clock { font-size: 32px; font-weight: 700; color: #c4b5fd; }
+.ci-cal-row { spacing: 4px; }
+.ci-cal-dow { font-size: 11px; font-weight: 700; color: #a79fc0; padding: 3px 0; }
+.ci-cal-day { font-size: 12px; font-weight: 500; color: #f5f2fc; padding: 6px 0; border-radius: 999px; }
+.ci-cal-today { background-color: #c4b5fd; color: #120f1a; font-weight: 700; }
+
+.ci-island-popup-track { spacing: 12px; padding: 6px 0 2px 0; }
+.ci-island-popup-meta { spacing: 2px; }
+.ci-privacy-row {
+    spacing: 8px;
+    padding: 6px 10px;
+    border-radius: 12px;
+    background-color: rgba(245, 242, 252, 0.06);
+}
+.ci-prog-wrap { spacing: 4px; }
+
+.ci-close-btn {
+    border-radius: 999px;
+    padding: 5px 6px;
+    background-color: rgba(245, 242, 252, 0.08);
+    transition-duration: 140ms;
+}
+.ci-close-btn:hover { background-color: rgba(248, 113, 113, 0.78); }
+
+.ci-media-title { font-size: 14px; font-weight: 700; color: #f5f2fc; }
+.ci-media-controls { spacing: 8px; }
+.ci-big-stat-row { spacing: 14px; }
+.ci-big-stat { font-size: 28px; font-weight: 700; color: #f5f2fc; }
+
+.ci-sparkline-box {
+    padding: 4px 6px;
+    background-color: rgba(12, 10, 18, 0.65);
+    border-radius: 14px;
+    border: 1px solid rgba(196, 181, 253, 0.16);
+}
+
+.ci-proc-item { spacing: 4px; }
+.ci-proc-row { spacing: 8px; }
+.ci-proc-name { font-size: 12px; font-weight: 500; color: #f5f2fc; }
+.ci-proc-val { font-size: 12px; font-weight: 600; color: #a79fc0; }
+
+.ci-bar-track { height: 6px; border-radius: 99px; background-color: rgba(245, 242, 252, 0.12); }
+.ci-bar-fill { height: 6px; border-radius: 99px; background-color: #c4b5fd; }
+.ci-bar-warm { background-color: #a5b4fc; }
+.ci-bar-high { background-color: #f87171; }
+.ci-bar-spotify { background-color: #1db954; }
+
+.ci-status-ok { font-size: 12px; font-weight: 700; color: #6ee7b7; }
+.ci-status-amber { font-size: 12px; font-weight: 700; color: #f59e0b; }
+.ci-status-bad { font-size: 12px; font-weight: 700; color: #fca5a5; }
+
+/* ── Buttons ────────────────────────────────────────────────────────── */
+.ci-action-btn {
+    border-radius: 13px;
+    padding: 8px 14px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #f5f2fc;
+    background-color: rgba(245, 242, 252, 0.08);
+    border: 1px solid rgba(196, 181, 253, 0.18);
+    transition-duration: 140ms;
+}
+.ci-action-btn:hover {
+    background-color: rgba(245, 242, 252, 0.16);
+    border-color: rgba(196, 181, 253, 0.62);
+}
+.ci-action-primary {
+    background-color: rgba(196, 181, 253, 0.24);
+    border-color: rgba(196, 181, 253, 0.64);
+}
+.ci-action-primary:hover { background-color: rgba(196, 181, 253, 0.36); }
+.ci-action-spotify {
+    background-color: rgba(29, 185, 84, 0.24);
+    border-color: rgba(29, 185, 84, 0.58);
+}
+.ci-action-spotify:hover { background-color: rgba(29, 185, 84, 0.38); }
+.ci-action-danger {
+    background-color: rgba(248, 113, 113, 0.22);
+    border-color: rgba(248, 113, 113, 0.58);
+}
+.ci-action-danger:hover { background-color: rgba(248, 113, 113, 0.38); }
+.ci-full-btn { margin-top: 2px; }
+.ci-project-btn { text-align: left; }

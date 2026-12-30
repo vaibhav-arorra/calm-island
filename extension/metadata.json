@@ -1,0 +1,9 @@
+{
+  "uuid": "calm-island@pxlsstudio.in",
+  "name": "Calm Island — Lavender",
+  "description": "By PXLS Studio. Apple-inspired Dynamic Island, debounced auto-hide capsule dock, Cairo ring gauges, live window previews, drag-to-reorder pinned apps, draggable volume & brightness sliders, native Control Center, and optional AI voice assistant for GNOME Shell 45-51.",
+  "url": "https://pxlsstudio.in",
+  "settings-schema": "org.gnome.shell.extensions.calm-island-public",
+  "shell-version": ["45", "46", "47", "48", "49", "50", "51"],
+  "version": 12
+}
